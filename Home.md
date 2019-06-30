@@ -42,6 +42,9 @@ Haakjesparen als `{{ ... }}` en `{% ... %}` geven het gebruik van Liquid-element
   Voor `map` gebruik je geen `_`: deze wordt alleen in de bronversie gebruikt, in de html-versie verdwijnt deze.
   Voor `bestand` gebruik je geen `.md`: het markdown-bestand (.md) wordt omgezet in een html-bestand, 
   de link wordt daarop automatisch aangepast.
-
+* voor een externe link is het default-gedrag dat deze in hetzelfde browser-venster opent.
+  Vaak is het handiger om deze in een nieuw venster/tabblad te openen. 
+  Voeg daarvoor aan het eind van de link toe: `{:target="_blank"}`. <br>
+  Voorbeeld: `[i&i](https://ieni.org){:target="_blank"}`
 
 
