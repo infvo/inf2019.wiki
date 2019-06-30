@@ -45,5 +45,5 @@ Haakjesparen als `{{ ... }}` en `{% ... %}` geven het gebruik van Liquid-element
 * voor een externe link is het default-gedrag dat deze in hetzelfde browser-venster opent.
   Vaak is het handiger om deze in een nieuw venster/tabblad te openen. 
   Voeg daarvoor aan het eind van de link toe: `{:target="_blank"}`. <br>
-  Voorbeeld: `[i&i](https://ieni.org){:target="_blank"}` - [i&i](https://ieni.org){:target="_blank"}
+  Voorbeeld: `[i&i](https://ieni.org){:target="_blank"}`
 
